@@ -22,6 +22,6 @@ Tested the agent with: *"Is TCS more profitable than Infosys right now?"*
 
 The agent correctly called the required tools, retrieved both companies' financial ratios and compared their profit margins (18.22% vs 16.22%).
 
-**What it got right:** Correct tool selection, ticker identification, numerical comparison and structured output.
+**What it got right:** Correct tool selection, ticker identification, numerical comparison and structured output. I checked and compared the raw tool outputs and what the LLM responded with.
 
 **Limitations:** It concluded that TCS was more profitable overall based only on profit margins. Higher profit margin means better profit relative to the revenue,  not necessarily higher absolute profit. The question didn't specify if it is talking about margins or absolute profit. It also trusted the retrieved data from our written tools without any verification.
